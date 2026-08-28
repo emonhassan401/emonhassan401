@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Emon Hasan
+# Monjurul Hasan EMon
 
-### Full-Stack Developer | Backend Engineer | CSE Graduate
+### Full-Stack Developer 
 
-I build reliable web applications, REST APIs, backend systems, and
+I build reliable web applications, REST APIs, Frontend systems, and
 database-driven solutions with a focus on clean architecture,
 performance, and practical problem solving.
 
